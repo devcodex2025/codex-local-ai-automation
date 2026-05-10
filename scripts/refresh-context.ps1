@@ -1,5 +1,5 @@
 param(
-  [string]$Model = "qwen2.5-coder:7b"
+  [string]$Model = "qwen3.5"
 )
 
 $ErrorActionPreference = "Stop"
