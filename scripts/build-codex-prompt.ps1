@@ -1,6 +1,6 @@
 param(
   [string]$Task,
-  [string]$Model = "qwen2.5-coder:7b",
+  [string]$Model = "qwen3.5",
   [int]$MaxFiles = 80,
   [int]$MaxFileChars = 12000
 )
