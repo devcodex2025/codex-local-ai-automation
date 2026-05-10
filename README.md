@@ -8,7 +8,7 @@ This setup uses local Ollama to compress repository context and generate a compa
 2. Pull a coding model:
 
 ```powershell
-ollama pull qwen2.5-coder:7b
+ollama pull qwen3.5
 ```
 
 Optional stronger models:
